@@ -1,0 +1,10 @@
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\boundaries\ActuatorResource.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\boundaries\SensorResource.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\controllers\managers\ActuatorManager.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\controllers\managers\MqttManager.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\controllers\managers\SensorManager.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\controllers\repositories\ActuatorRepository.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\controllers\repositories\SensorRepository.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\entities\Actuator.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\entities\Sensor.java
+C:\Users\marwe\Desktop\Nouveau dossier (3)\greenhouse\src\main\java\com\greenhouse\JAXRSConfiguration.java

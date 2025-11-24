@@ -1,0 +1,12 @@
+com\greenhouse\controllers\repositories\ActuatorRepository.class
+com\greenhouse\entities\Actuator.class
+com\greenhouse\controllers\managers\MqttManager$1.class
+com\greenhouse\controllers\managers\SensorManager.class
+com\greenhouse\controllers\managers\ActuatorManager.class
+com\greenhouse\controllers\managers\MqttManager.class
+com\greenhouse\controllers\repositories\SensorRepository.class
+com\greenhouse\JAXRSConfiguration.class
+com\greenhouse\boundaries\ActuatorResource.class
+com\greenhouse\entities\Sensor.class
+com\greenhouse\boundaries\SensorResource.class
+com\greenhouse\controllers\managers\SensorManager$SensorAlert.class
